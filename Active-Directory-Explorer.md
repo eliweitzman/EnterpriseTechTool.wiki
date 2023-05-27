@@ -4,7 +4,7 @@ The Active Directory explorer tool is a tool that abstracts the three main Get-A
   <img src="https://raw.githubusercontent.com/eliweitzman/EnterpriseTechTool/main/ImageAssets/ADExplorerSC.png?token=GHSAT0AAAAAACAWBLWHP2SNR5AZKSLR5AWSZDSTTBQ" alt="A screenshot of the Active Directory Explorer window." width=30% height=30%/>
 </p>
 
-**_Get-ADUser_**
+## **_Get-ADUser_**
 
 The Get-ADUser query retrieves the following properties: 
 - Name
@@ -17,7 +17,7 @@ The Get-ADUser query retrieves the following properties:
 - SID
 - UserPrincipalName
 
-**_Get-ADComputer_**
+## **_Get-ADComputer_**
 
 The Get-ADComputer query retrieves the following properties:
 - Description
@@ -37,7 +37,7 @@ The Get-ADComputer query retrieves the following properties:
 - WhenCreated
 - WhenCreated
 
-**_Get-ADGroup_**
+## **_Get-ADGroup_**
 
 The Get-ADGRoup query retrieves the following properties: 
 - DistinguishedName
