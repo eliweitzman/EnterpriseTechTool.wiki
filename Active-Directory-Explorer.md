@@ -32,3 +32,14 @@ The Get-ADComputer query retrieves the following properties:
 - WhenChanged
 - WhenCreated
 - WhenCreated
+
+**_Get-ADGroup_**
+
+The Get-ADGRoup query retrieves the following properties: 
+- DistinguishedName
+- GroupCategory
+- GroupScope
+- Name
+- SamAccountName
+- Description
+- Members
