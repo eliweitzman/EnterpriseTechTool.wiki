@@ -14,3 +14,7 @@ The command run is `Get-ADComputer $hostname -Properties * -Server $domain -Cred
 For Windows LAPS, the behavior changes slightly. Windows LAPS queries use the Get-LAPSADPassword command. IF you use Azure AD, the query will need to be changed as well (Adding issue soon). 
 
 For now, the Windows LAPS function runs a query using `Get-LapsADPassword -ComputerName $hostname -Credential (Get-Credential -Credential $usernameInput.Text) -AsPlainText | Select-Object -ExpandProperty Password`
+
+<p align="center">
+  <img src="https://github.com/eliweitzman/EnterpriseTechTool/blob/main/ImageAssets/LAPSSC.png" alt="A screenshot of the application window." width=50% height=50%/>
+</p>
