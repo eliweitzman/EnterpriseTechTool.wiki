@@ -35,6 +35,8 @@ For Windows LAPS, the behavior changes slightly. Windows LAPS queries use the Ge
 
 For now, the Windows LAPS function runs a query using `Get-LapsADPassword -ComputerName $hostname -Credential (Get-Credential -Credential $usernameInput.Text) -AsPlainText | Select-Object -ExpandProperty Password`
 
+_A standalone version of the LAPS client currently lives at [https://github.com/eliweitzman/ETT-LAPS](https://github.com/eliweitzman/ETT-LAPS) in case you don't want to download the whole toolkit! Version updates for this will be updated in sequence, but all changes will be made here in ETT._
+
 ## Update Apps (Winget)
 
 The "Update Apps" function is an extremely simple command, but does have prerequisites. This command runs on [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/), the Windows Package Manager. On newer Windows builds, this is already installed, so long as the "[App Installer](https://apps.microsoft.com/store/detail/app-installer/9NBLGGH4NNS1?hl=en-us&gl=us&rtc=1)" application is installed on the machine. 
