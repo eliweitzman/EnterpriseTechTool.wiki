@@ -1,8 +1,8 @@
+"The Hub" is the main four functions that first appear on program run. These functions are:
+
 <p align="center">
   <img src="https://github.com/eliweitzman/EnterpriseTechTool/blob/main/ImageAssets/UI%20Screenshot.png" alt="A screenshot of the application window." width=25% height=25%/>
 </p>
-
-"The Hub" is the main four functions that first appear on program run. These functions are:
 
 ## Clear Last Login
 
