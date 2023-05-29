@@ -3,5 +3,5 @@ Welcome to the EnterpriseTechTool wiki!
 This space will feature more detailed documentation for ETT's many tools and libraries.
 
 <p align="center">
-  <img src="https://github.com/eliweitzman/EnterpriseTechTool/blob/main/ImageAssets/UI%20Screenshot.png" alt="A screenshot of the application window." width=50% height=50%/>
+  <img src="https://github.com/eliweitzman/EnterpriseTechTool/blob/main/ImageAssets/Eli's%20Enterprise.png" alt="A screenshot of the application window." width=50% height=50%/>
 </p>
