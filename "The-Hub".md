@@ -41,6 +41,19 @@ For now, the Windows LAPS function runs a query using `Get-LapsADPassword -Compu
 
 _A standalone version of the LAPS client currently lives at [https://github.com/eliweitzman/ETT-LAPS](https://github.com/eliweitzman/ETT-LAPS) in case you don't want to download the whole toolkit! Version updates for this will be updated in sequence, but all changes will be made here in ETT._
 
+_Experimental - Azure AD Windows LAPS Scenario_
+This is currently in alpha development, however needs significant testing, as it's approach is most definitely not functional yet. The current query run is as follows:
+
+`#Connect to the MS Graph API`
+
+`Connect-MgGraph -TenantId $tenantID -ClientId $clientID`
+
+`#Get the password`
+
+`$lapsResult = Get-LapsAADPassword -DeviceIds $hostnameInput.Text -AsPlainText`
+
+This procedural difference is experimental, and untested as of now. Current tracking is kept in [Issue #5](https://github.com/eliweitzman/EnterpriseTechTool/issues/5)
+
 ## Update Apps (Winget)
 
 The "Update Apps" function is an extremely simple command, but does have prerequisites. This command runs on [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/), the Windows Package Manager. On newer Windows builds, this is already installed, so long as the "[App Installer](https://apps.microsoft.com/store/detail/app-installer/9NBLGGH4NNS1?hl=en-us&gl=us&rtc=1)" application is installed on the machine. 
