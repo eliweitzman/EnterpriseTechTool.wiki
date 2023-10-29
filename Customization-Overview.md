@@ -10,5 +10,8 @@ The branding section contains two features as of now. First, is to customize the
 
 As well, there is a variable location. This correlates to a 126x74 picturebox, which will appear when this value is in use. To use a custom logo, make sure it is on a public web link, and provide the location as a string value for the variable. This will insert whichever image you prefer into the main "hub" interface, to the right of the title.
 
+## Background Image
+As of version 1.1, ETT now supports custom background images. Simply replace the `$backgroundImagePath` value to a URL for an image (NOTE: GIFs are not supported due to Windows Forms limitations). As well, a new flag for `$ettHeaderTextColor' is now available, should the background image contrast with the responside dark/light mode, it will override the text color and set it to a fixed value.
+
 ## Compliance Thresholds
 ETT has an embedded compliance check option, which runs at startup. Currently, you can customize compliance checks for the following values: RAM, Available drivespace, and Windows Version (22H2, 1809, etc). To run compliance checks at startup, first set the compliance check for the given value to `$true`, and then set the minimum threshold (i.e. `$ramMinimum = 8` for 8 GB minimum on a system). 
