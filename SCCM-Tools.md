@@ -4,7 +4,7 @@ SCCM Tools contains various tools in relation to device triage and actions to as
 
 NOTE: SCCM Tools currently will only show up IF a device has the SCCM client installed.
 
-Current functions include:
+### Current functions
 
 * Application Deployment Cycle
 * Discovery Data Collection Cycle
