@@ -5,6 +5,8 @@ Admin mode changes the general runtime for core applications to run as an admini
 
 Admin Mode is adjusted by changing the `$adminmode` variable between true and false (`$true` and `$false` respectively). The default versions compiled have this feature off by default (except for the admin-compiled version)
 
+_COMING IN 1.2.1 - "Run as Admin" functionality for adminmode_
+
 ## Branding
 The branding section contains two features as of now. First, is to customize the color scheme. This feature accepts a [HEX](https://colorpicker.me/#ffffff) value and adjusts the colors of the buttons to whichever color is preferred or set.
 
