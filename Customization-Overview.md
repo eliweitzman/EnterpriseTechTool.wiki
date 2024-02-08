@@ -3,9 +3,9 @@ ETT features the unique ability to customize various features, and make it the m
 ## Admin Mode
 Admin mode changes the general runtime for core applications to run as an administrator context. When run in a PowerShell, this automatically elevates the entire runtime to administrative context, which is acquired through a UAC prompt. Thanks to [Experta Consulting](https://blog.expta.com/2017/03/how-to-self-elevate-powershell-script.html) for the resource on this one!
 
-Admin Mode is adjusted by changing the `$adminmode` variable between true and false (`$true` and `$false` respectively). The default versions compiled have this feature off by default (except for the admin-compiled version)
+Admin Mode is adjusted by changing the `$adminmode` variable between true and false (`$true` and `$false` respectively). The default versions compiled have can be run in admin mode by right-clicking on the application, and selecting "run as admin"
 
-_COMING IN 1.2.1 - "Run as Admin" functionality for adminmode_
+
 
 ## Branding
 The branding section contains two features as of now. First, is to customize the color scheme. This feature accepts a [HEX](https://colorpicker.me/#ffffff) value and adjusts the colors of the buttons to whichever color is preferred or set.
